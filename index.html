@@ -1,216 +1,110 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cola de Caballo - Planta Medicinal</title>
-
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background: #f1f7ed;
-    color: #294b32;
-    line-height: 1.7;
-}
-
-header {
-    background: #285b3b;
-    color: white;
-    text-align: center;
-    padding: 35px 15px;
-}
-
-header h1 {
-    font-size: 35px;
-}
-
-nav {
-    background: #477b50;
-    padding: 15px;
-    text-align: center;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 10px;
-    font-weight: bold;
-}
-
-.portada {
-    text-align: center;
-    padding: 35px 15px;
-    background: #dcebd5;
-}
-
-.portada img {
-    width: 280px;
-    max-width: 90%;
-    border-radius: 15px;
-    margin: 20px;
-}
-
-section {
-    background: white;
-    margin: 25px auto;
-    padding: 25px;
-    max-width: 950px;
-    border-radius: 12px;
-    box-shadow: 0 3px 10px #00000012;
-}
-
-h2 {
-    color: #367047;
-    margin-bottom: 12px;
-}
-
-ul {
-    padding-left: 25px;
-}
-
-footer {
-    background: #285b3b;
-    color: white;
-    text-align: center;
-    padding: 20px;
-}
-
-@media(max-width:600px) {
-    nav a {
-        display: inline-block;
-        margin: 5px;
-    }
-
-    header h1 {
-        font-size: 27px;
-    }
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cola de Caballo - Planta Medicinal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e8f5e9;
+            margin: 0;
+            padding: 20px;
+        }
+        .tarjeta {
+            background-color: white;
+            max-width: 700px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+        h1 {
+            color: #2e7d32;
+        }
+        img {
+            width: 90%;
+            max-width: 500px;
+            border-radius: 12px;
+            border: 3px solid #66bb6a;
+        }
+        h2 {
+            color: #388e3c;
+            text-align: left;
+        }
+        p, li {
+            text-align: left;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+        .dato {
+            background-color: #f1f8e9;
+            padding: 10px;
+            border-radius: 10px;
+        }
+    </style>
 </head>
-
 <body>
 
-<header>
-    <h1>🌿 Cola de Caballo 🌿</h1>
-    <p>Conociendo las propiedades de las plantas medicinales</p>
-</header>
+    <div class="tarjeta">
 
-<nav>
-    <a href="#descripcion">Descripción</a>
-    <a href="#origen">Origen</a>
-    <a href="#propiedades">Propiedades</a>
-    <a href="#usos">Usos</a>
-    <a href="#precauciones">Precauciones</a>
-</nav>
+        <!-- TÍTULO PRINCIPAL -->
+        <h1>🌿 COLA DE CABALLO</h1>
+        <h3>Planta Medicinal</h3>
 
-<div class="portada">
-    <h2>Equisetum arvense</h2>
-    <p>Una planta conocida por sus usos tradicionales en la medicina natural.</p>
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Equisetum_arvense_1.jpg/640px-Equisetum_arvense_1.jpg"
-    alt="Planta cola de caballo">
-</div>
+        <!-- IMAGEN DE LA PLANTA -->
+        <img src="cola-de-caballo.jpg" alt="Planta medicinal cola de caballo con tallos verdes">
+        <p style="text-align:center; color: gray;">
+            <i>Nombre científico: Equisetum arvense</i>
+        </p>
 
-<section id="descripcion">
-    <h2>1. Descripción de la planta</h2>
-    <p>
-    La cola de caballo es una planta perenne que pertenece
-    al género Equisetum. Se caracteriza por sus tallos
-    verdes, delgados y articulados, que tienen una apariencia
-    similar a una cola de caballo.
-    </p>
-    <p>
-    Puede crecer en lugares húmedos, cerca de ríos,
-    arroyos y terrenos con suficiente agua.
-    </p>
-</section>
+        <!-- DESCRIPCIÓN -->
+        <h2>¿Qué es la cola de caballo?</h2>
+        <p>
+            La cola de caballo es una planta muy antigua que crece en
+            lugares húmedos, cerca de ríos y campos. No tiene flores
+            ni hojas grandes, solo tallos verdes delgados con muchos
+            nuditos, por eso se parece a la cola de un caballo.
+            Es famosa porque contiene mucho silicio, un mineral que
+            ayuda a fortalecer el cuerpo.
+        </p>
 
-<section id="origen">
-    <h2>2. Origen y distribución</h2>
-    <p>
-    La cola de caballo tiene una distribución amplia en
-    distintas regiones del mundo. Se encuentra en partes
-    de Europa, Asia y América, incluyendo México.
-    </p>
-    <p>
-    No es exclusiva de México, por lo que no debe
-    considerarse una especie endémica de nuestro país.
-    </p>
-</section>
+        <!-- BENEFICIOS -->
+        <h2>Beneficios y usos medicinales</h2>
+        <ul>
+            <li><b>Para los riñones:</b> Ayuda a eliminar el exceso de agua del cuerpo, es diurética.</li>
+            <li><b>Para los huesos y uñas:</b> Su silicio ayuda a que los huesos y uñas sean más fuertes.</li>
+            <li><b>Para el cabello:</b> Ayuda a que el cabello crezca fuerte y no se quiebre.</li>
+            <li><b>Para heridas:</b> Se usa para lavar heridas y ayudar a que cicatricen.</li>
+            <li><b>Para la piel:</b> Ayuda a combatir el acné y a tener la piel más sana.</li>
+        </ul>
 
-<section id="propiedades">
-    <h2>3. Propiedades medicinales</h2>
-    <p>
-    Tradicionalmente, la cola de caballo se ha utilizado
-    en la herbolaria por su contenido de minerales y
-    compuestos vegetales.
-    </p>
-    <ul>
-        <li>Contiene compuestos fenólicos.</li>
-        <li>Contiene flavonoides.</li>
-        <li>Es conocida por su contenido de sílice.</li>
-        <li>Se estudian sus posibles propiedades antioxidantes.</li>
-    </ul>
-</section>
+        <!-- CÓMO SE USA -->
+        <h2>¿Cómo se usa?</h2>
+        <p>
+            <b>1. En té:</b> Se hierve una cucharada de tallos secos en una taza de agua y se toma tibio.<br>
+            <b>2. Para lavar heridas:</b> Se deja enfriar el té y se usa para limpiar la piel.<br>
+            <b>3. Para el cabello:</b> Se usa el té frío como último enjuague después de bañarse.
+        </p>
 
-<section id="usos">
-    <h2>4. Usos tradicionales</h2>
-    <p>
-    En la medicina tradicional, la cola de caballo se ha
-    utilizado principalmente como planta diurética.
-    También se emplea en algunos productos herbales
-    para el cuidado de la piel y el cabello.
-    </p>
-    <p>
-    Estos usos tradicionales no significan que todos
-    sus beneficios estén comprobados científicamente.
-    </p>
-</section>
+        <!-- PRECAUCIÓN -->
+        <div class="dato">
+            <h2>⚠️ Precaución</h2>
+            <p>
+                No se debe tomar todos los días por mucho tiempo.
+                No se recomienda para mujeres embarazadas ni para
+                personas con problemas del riñón sin consultar a un doctor.
+            </p>
+        </div>
 
-<section>
-    <h2>5. Importancia cultural y natural</h2>
-    <p>
-    Las plantas medicinales forman parte de los
-    conocimientos tradicionales de diferentes comunidades.
-    Su estudio permite valorar la biodiversidad y conservar
-    los saberes relacionados con la naturaleza.
-    </p>
-</section>
+        <br>
+        <p style="text-align:center;">
+            <b>Conclusión:</b> La cola de caballo es una planta muy útil
+            para cuidar los riñones, los huesos, la piel y el cabello.
+        </p>
 
-<section id="precauciones">
-    <h2>6. Precauciones</h2>
-    <ul>
-        <li>No debe utilizarse sin orientación profesional.</li>
-        <li>Puede presentar riesgos e interacciones con medicamentos.</li>
-        <li>No se recomienda durante el embarazo o lactancia.</li>
-        <li>Las personas con enfermedades renales o cardíacas deben evitarla salvo indicación médica.</li>
-        <li>No sustituye los tratamientos médicos.</li>
-    </ul>
-</section>
+    </div>
 
-<section>
-    <h2>7. Conclusión</h2>
-    <p>
-    La cola de caballo es una planta interesante por sus
-    características y sus usos tradicionales. Conocerla
-    nos ayuda a valorar las plantas medicinales, cuidar
-    el medio ambiente y comprender la importancia de
-    utilizar responsablemente los recursos naturales.
-    </p>
-</section>
-
-<footer>
-    <p>Proyecto escolar: Plantas medicinales</p>
-    <p>Cola de Caballo - Equisetum arvense</p>
-    <p>🌿 Cuidemos y valoremos la naturaleza 🌿</p>
-</footer>
-<img src="imagen%20cola%20de%20caballo.jpg"
-alt="Planta cola de caballo"
-width="300">
 </body>
 </html>
